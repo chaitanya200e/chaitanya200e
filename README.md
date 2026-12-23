@@ -1,40 +1,41 @@
 # Hi 👋, I'm Chaitanya Mandale
 
-💻 Full Stack Web Developer
-🎓 IT Student from India
-🚀 Currently working on Smart Paperless Queue Management System
+🎓 Fourth-Year Computer Science & Engineering Student at Jhulelal Institute of Technology, Nagpur, India.
 
-## 🚀 Tech Stack
+💻 Aspiring Data Scientist | Python & SQL Enthusiast
 
-* HTML
-* CSS
-* JavaScript
-* React
-* Firebase
-* Git & GitHub
+🚀 Interested in turning data into meaningful insights and solving real-world problems through technology.
+
+## 🛠️ Tech Stack & Tools
+
+- **Programming:** Python, C++, JavaScript
+- **Data Analysis:** Pandas, NumPy
+- **Databases:** SQL, Firebase
+- **Machine Learning:** Scikit-learn
+- **Visualization:** Power BI (Learning)
+- **Tools:** Git, GitHub, VS Code
 
 ## 🌱 Currently Learning
 
-* Full Stack Development
-* Firebase
-* APIs
-* DSA in C++
+- Python for Data Science
+- SQL & Database Management
+- Statistics and Data Analysis
+- Machine Learning Algorithms
+- Data Visualization
+- Data Structures & Algorithms
+
+## 🎯 Career Goals
+
+- Build strong foundations in Data Science and Data Analytics.
+- Work on real-world data-driven projects.
+- Gain practical industry experience through internships.
+- Grow as a Data Scientist.
 
 ## 📫 Connect With Me
-* LinkedIn: https://www.linkedin.com/in/chaitanya-mandale-0a6a232b1
 
+- LinkedIn: [Chaitanya Mandale](https://www.linkedin.com/in/chaitanya-mandale-0a6a232b1)
+- GitHub: [@chaitanya200e](https://github.com/chaitanya200e)
 
-<!--
-**chaitanya200e/chaitanya200e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ *Always learning, building, and exploring new technologies.*
